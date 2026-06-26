@@ -1,0 +1,25 @@
+body{
+    font-family: Arial;
+    background: #fafafa;
+    text-align: center;
+}
+
+.profile{
+    width: 350px;
+    margin: auto;
+}
+
+.stats{
+    display: flex;
+    justify-content: space-around;
+}
+
+.post{
+    border: 1px solid gray;
+    padding: 20px;
+    margin: 10px;
+}
+
+button{
+    padding: 10px 20px;
+}
